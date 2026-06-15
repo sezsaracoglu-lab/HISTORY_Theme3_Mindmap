@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theme 3 · Flow Map — The Mind–Body Problem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f5f0e4;--ink:#3b332a;--soft:#6f6655;--faint:#7d735d;--gold:#b0863a;
+    --serif:"Cormorant Garamond",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;}
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:var(--sans);color:var(--ink);
+    background:radial-gradient(1100px 540px at 88% -6%,#efe7f6 0,transparent 55%),radial-gradient(950px 500px at -6% 14%,#e4f1ea 0,transparent 50%),radial-gradient(880px 560px at 50% 113%,#f8ece0 0,transparent 55%),var(--bg);}
+  header{text-align:center;padding:36px 22px 4px;max-width:1040px;margin:0 auto;}
+  .kick{letter-spacing:.3em;font-size:11px;font-weight:700;color:var(--gold);text-transform:uppercase;}
+  h1{font-family:var(--serif);font-size:clamp(24px,4vw,38px);margin:8px 0 2px;color:#2c2a22;font-weight:700;}
+  header p{color:var(--soft);font-size:14px;margin:6px 0 0;}
+  .legend{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px auto 0;}
+  .legend span{font-size:11.5px;font-weight:600;color:#fff;padding:5px 11px;border-radius:999px;}
+  .mapwrap{max-width:1220px;margin:12px auto 10px;padding:0 14px;overflow-x:auto;}
+  svg{width:100%;height:auto;display:block;min-width:880px;}
+  svg text{font-family:var(--sans);}
+  footer{text-align:center;color:var(--faint);font-size:12px;padding:6px 20px 50px;}
+</style>
+</head>
+<body>
+<header>
+  <div class="kick">Theme 3 · Flow Map</div>
+  <h1>The Mind–Body Problem</h1>
+  <p>One logical puzzle (Westphal's inconsistent tetrad) drives the whole theme: four claims can't all be true, so every theory must DENY one. Which one it denies tells you what kind of theory it is.</p>
+  <div class="legend">
+    <span style="background:#b0863a">Builds on Themes 1–2 · tetrad</span>
+    <span style="background:#5a87b8">Deny (1): physicalism</span>
+    <span style="background:#8d7bb0">Deny (2): idealism</span>
+    <span style="background:#4f9e6f">Deny (3): no interaction</span>
+    <span style="background:#cf6a55">Deny (4): interaction kept</span>
+  </div>
+</header>
+
+<div class="mapwrap">
+<svg viewBox="0 0 1180 880" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Theme 3 flow map">
+  <defs>
+    <marker id="ag" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#b0863a"/></marker>
+  </defs>
+
+  <!-- continuity banner -->
+  <rect x="40" y="32" width="1100" height="58" rx="14" fill="rgba(176,134,58,0.16)" stroke="#b0863a" stroke-width="2.5"/>
+  <text x="590" y="56" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="19" font-weight="700" fill="#9c7a2f">BUILDS ON THEMES 1–2</text>
+  <text x="590" y="78" text-anchor="middle" font-size="12.5" fill="#6f6655">Descartes&#8217; dualism (Theme 1) freed science by splitting mind from body — and created THIS problem. Wundt&#8217;s &#8216;psychophysical parallelism&#8217; was one answer to it.</text>
+
+  <!-- basic concepts strip -->
+  <text x="590" y="112" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b0863a">First, the philosopher&#8217;s toolkit — four basic concepts</text>
+  <g font-size="11.5">
+    <rect x="40" y="122" width="266" height="58" rx="10" fill="#fffdf8" stroke="#b0863a" stroke-width="1.4"/>
+    <text x="173" y="145" text-anchor="middle" font-weight="700" fill="#3b332a">Ontology vs Epistemology</text><text x="173" y="164" text-anchor="middle" fill="#6f6655">what EXISTS vs how we KNOW it</text>
+    <rect x="318" y="122" width="266" height="58" rx="10" fill="#fffdf8" stroke="#b0863a" stroke-width="1.4"/>
+    <text x="451" y="145" text-anchor="middle" font-weight="700" fill="#3b332a">Rationalism vs Empiricism</text><text x="451" y="164" text-anchor="middle" fill="#6f6655">knowledge from REASON vs EXPERIENCE</text>
+    <rect x="596" y="122" width="266" height="58" rx="10" fill="#fffdf8" stroke="#b0863a" stroke-width="1.4"/>
+    <text x="729" y="145" text-anchor="middle" font-weight="700" fill="#3b332a">Reductionism</text><text x="729" y="164" text-anchor="middle" fill="#6f6655">explain higher by lower (mind→brain→physics)</text>
+    <rect x="874" y="122" width="266" height="58" rx="10" fill="#fffdf8" stroke="#b0863a" stroke-width="1.4"/>
+    <text x="1007" y="145" text-anchor="middle" font-weight="700" fill="#3b332a">Appearance vs Reality</text><text x="1007" y="164" text-anchor="middle" fill="#6f6655">how things SEEM vs how they ARE</text>
+  </g>
+  <line x1="590" y1="180" x2="590" y2="200" stroke="#b0863a" stroke-width="2.5" marker-end="url(#ag)"/>
+
+  <!-- TETRAD banner -->
+  <rect x="120" y="202" width="940" height="118" rx="16" fill="#332f29" stroke="#b0863a" stroke-width="2"/>
+  <text x="590" y="228" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="20" font-weight="700" fill="#e0c489">THE INCONSISTENT TETRAD (Westphal)</text>
+  <g font-size="12.5" fill="#f3ead7">
+    <rect x="140" y="240" width="450" height="30" rx="7" fill="rgba(255,255,255,0.06)" stroke="#7a6e52"/><text x="156" y="260">(1) The mind is a NONPHYSICAL thing</text>
+    <rect x="590" y="240" width="450" height="30" rx="7" fill="rgba(255,255,255,0.06)" stroke="#7a6e52"/><text x="606" y="260">(2) The body is a PHYSICAL thing</text>
+    <rect x="140" y="274" width="450" height="30" rx="7" fill="rgba(255,255,255,0.06)" stroke="#7a6e52"/><text x="156" y="294">(3) Mind and body INTERACT</text>
+    <rect x="590" y="274" width="450" height="30" rx="7" fill="rgba(255,255,255,0.06)" stroke="#7a6e52"/><text x="606" y="294">(4) Physical &amp; nonphysical things CANNOT interact</text>
+  </g>
+  <text x="590" y="344" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9c7a2f">All four can&#8217;t be true together — any 3 are consistent, so each theory must DENY one. Which one?  &#8595;</text>
+
+  <!-- fan arrows to 4 columns -->
+  <g fill="none" stroke="#b0863a" stroke-width="2.2" marker-end="url(#ag)">
+    <path d="M300,320 C200,340 173,352 173,366"/>
+    <path d="M470,320 C451,344 451,352 451,366"/>
+    <path d="M710,320 C729,344 729,352 729,366"/>
+    <path d="M880,320 C1000,340 1007,352 1007,366"/>
+  </g>
+
+  <!-- COLUMN HEADERS -->
+  <g font-family="Cormorant Garamond,serif" font-weight="700" text-anchor="middle">
+    <rect x="40" y="368" width="266" height="52" rx="11" fill="#5a87b8"/><text x="173" y="389" font-size="13" fill="#fffdf8">DENY (1): mind is nonphysical</text><text x="173" y="408" font-size="12.5" fill="#fffdf8">→ PHYSICALISM</text>
+    <rect x="318" y="368" width="266" height="52" rx="11" fill="#8d7bb0"/><text x="451" y="389" font-size="13" fill="#fffdf8">DENY (2): body is physical</text><text x="451" y="408" font-size="12.5" fill="#fffdf8">→ IDEALISM</text>
+    <rect x="596" y="368" width="266" height="52" rx="11" fill="#4f9e6f"/><text x="729" y="389" font-size="13" fill="#fffdf8">DENY (3): they interact</text><text x="729" y="408" font-size="12.5" fill="#fffdf8">→ NO INTERACTION</text>
+    <rect x="874" y="368" width="266" height="52" rx="11" fill="#cf6a55"/><text x="1007" y="389" font-size="12.5" fill="#fffdf8">DENY (4): can&#8217;t interact</text><text x="1007" y="408" font-size="12.5" fill="#fffdf8">→ INTERACTION KEPT</text>
+  </g>
+
+  <!-- COLUMN THEORY BOXES -->
+  <g font-size="11.5">
+    <!-- Deny 1: physicalism (blue) -->
+    <rect x="40" y="430" width="266" height="48" rx="10" fill="#fffdf8" stroke="#5a87b8" stroke-width="1.4"/><text x="173" y="450" text-anchor="middle" font-weight="700" fill="#466ea0">Identity theory</text><text x="173" y="468" text-anchor="middle" fill="#6f6655">mind = brain (type vs token identity)</text>
+    <rect x="40" y="486" width="266" height="48" rx="10" fill="#fffdf8" stroke="#5a87b8" stroke-width="1.4"/><text x="173" y="506" text-anchor="middle" font-weight="700" fill="#466ea0">Eliminative materialism</text><text x="173" y="524" text-anchor="middle" fill="#6f6655">folk psychology is a FALSE theory (Churchlands)</text>
+    <rect x="40" y="542" width="266" height="48" rx="10" fill="#fffdf8" stroke="#5a87b8" stroke-width="1.4"/><text x="173" y="562" text-anchor="middle" font-weight="700" fill="#466ea0">Behaviourism</text><text x="173" y="580" text-anchor="middle" fill="#6f6655">mind = dispositions to behave</text>
+    <rect x="40" y="598" width="266" height="48" rx="10" fill="#fffdf8" stroke="#5a87b8" stroke-width="1.4"/><text x="173" y="618" text-anchor="middle" font-weight="700" fill="#466ea0">Epiphenomenalism</text><text x="173" y="636" text-anchor="middle" fill="#6f6655">brain→mind only; mind causes nothing</text>
+
+    <!-- Deny 2: idealism (purple) -->
+    <rect x="318" y="430" width="266" height="80" rx="10" fill="#fffdf8" stroke="#8d7bb0" stroke-width="1.4"/><text x="451" y="456" text-anchor="middle" font-weight="700" fill="#6b5e8e">Idealism / Phenomenalism</text><text x="451" y="476" text-anchor="middle" fill="#6f6655">Berkeley: everything is mental;</text><text x="451" y="492" text-anchor="middle" fill="#6f6655">there is no mind-independent matter</text>
+
+    <!-- Deny 3: no interaction (green) -->
+    <rect x="596" y="430" width="266" height="48" rx="10" fill="#fffdf8" stroke="#4f9e6f" stroke-width="1.4"/><text x="729" y="450" text-anchor="middle" font-weight="700" fill="#3a7a55">Parallelism</text><text x="729" y="468" text-anchor="middle" fill="#6f6655">two synced clocks, never interacting</text>
+    <rect x="596" y="486" width="266" height="48" rx="10" fill="#fffdf8" stroke="#4f9e6f" stroke-width="1.4"/><text x="729" y="506" text-anchor="middle" font-weight="700" fill="#3a7a55">Leibniz: pre-established harmony</text><text x="729" y="524" text-anchor="middle" fill="#6f6655">synced in advance by God</text>
+    <rect x="596" y="542" width="266" height="48" rx="10" fill="#fffdf8" stroke="#4f9e6f" stroke-width="1.4"/><text x="729" y="562" text-anchor="middle" font-weight="700" fill="#3a7a55">Occasionalism</text><text x="729" y="580" text-anchor="middle" fill="#6f6655">Malebranche: God coordinates each occasion</text>
+    <rect x="596" y="598" width="266" height="48" rx="10" fill="#fffdf8" stroke="#4f9e6f" stroke-width="1.4"/><text x="729" y="618" text-anchor="middle" font-weight="700" fill="#3a7a55">Double Aspect Theory</text><text x="729" y="636" text-anchor="middle" fill="#6f6655">Spinoza: one substance, two aspects</text>
+
+    <!-- Deny 4: interaction kept (terracotta) -->
+    <rect x="874" y="430" width="266" height="80" rx="10" fill="#fffdf8" stroke="#cf6a55" stroke-width="1.4"/><text x="1007" y="452" text-anchor="middle" font-weight="700" fill="#b1503c">Descartes&#8217; interactionism</text><text x="1007" y="470" text-anchor="middle" fill="#6f6655">substance dualism; they meet at the</text><text x="1007" y="486" text-anchor="middle" fill="#6f6655">pineal gland — problem: HOW?</text>
+    <rect x="874" y="518" width="266" height="72" rx="10" fill="#fffdf8" stroke="#cf6a55" stroke-width="1.4"/><text x="1007" y="540" text-anchor="middle" font-weight="700" fill="#b1503c">Emergentism</text><text x="1007" y="558" text-anchor="middle" fill="#6f6655">mind emerges from complexity —</text><text x="1007" y="574" text-anchor="middle" fill="#6f6655">novel, yet causally efficacious</text>
+  </g>
+
+  <!-- NOTES + OUTCOME -->
+  <rect x="40" y="664" width="555" height="58" rx="11" fill="rgba(176,134,58,0.08)" stroke="#b0863a" stroke-width="1.4"/>
+  <text x="56" y="686" font-size="12" font-weight="700" fill="#9c7a2f">Property dualism (a halfway house)</text>
+  <text x="56" y="704" font-size="11.5" fill="#6f6655">ONE substance, but irreducible MENTAL properties; causal</text>
+  <text x="56" y="718" font-size="11.5" fill="#6f6655">closure then pushes it toward epiphenomenalism.</text>
+  <rect x="605" y="664" width="535" height="58" rx="11" fill="rgba(176,134,58,0.08)" stroke="#b0863a" stroke-width="1.4"/>
+  <text x="621" y="686" font-size="12" font-weight="700" fill="#9c7a2f">Psychophysical parallelism (Wundt)</text>
+  <text x="621" y="704" font-size="11.5" fill="#6f6655">a MONIST version of parallelism — one reality, two kinds</text>
+  <text x="621" y="718" font-size="11.5" fill="#6f6655">of causality (links straight back to Theme 1).</text>
+
+  <rect x="120" y="742" width="940" height="78" rx="16" fill="rgba(79,158,111,0.14)" stroke="#4f9e6f" stroke-width="2.5"/>
+  <text x="590" y="770" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="18" font-weight="700" fill="#3a7a55">THE TAKEAWAY · every theory pays a price by denying one proposition</text>
+  <text x="590" y="794" text-anchor="middle" font-size="12.5" fill="#6f6655">Even the tidy physicalist routes must still answer QUALIA (&#8216;what it is like&#8217;, Nagel) and Ryle&#8217;s CATEGORY MISTAKE</text>
+  <text x="590" y="812" text-anchor="middle" font-size="12.5" fill="#6f6655">(treating &#8216;the mind&#8217; as a thing in the same category as the body).</text>
+</svg>
+</div>
+<footer>🧠 Theme 3 flow map · one tetrad, four ways out. Deny (1) → physicalism · (2) → idealism · (3) → no-interaction theories · (4) → interactionism. Zoom in to read each box.</footer>
+</body>
+</html>
